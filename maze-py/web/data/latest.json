@@ -1,0 +1,7506 @@
+{
+  "grid": {
+    "width": 20,
+    "height": 10
+  },
+  "start": [
+    0,
+    0
+  ],
+  "target": [
+    19,
+    9
+  ],
+  "found": true,
+  "events": [
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        0,
+        0
+      ],
+      "step": 0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        0,
+        0
+      ],
+      "child": [
+        1,
+        0
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        0,
+        0
+      ],
+      "child": [
+        0,
+        1
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        1,
+        0
+      ],
+      "step": 1
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        1,
+        0
+      ],
+      "child": [
+        2,
+        0
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        1,
+        0
+      ],
+      "child": [
+        1,
+        1
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        1,
+        1
+      ],
+      "step": 2
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        1,
+        1
+      ],
+      "child": [
+        2,
+        1
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        1,
+        1
+      ],
+      "child": [
+        1,
+        2
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        2,
+        1
+      ],
+      "step": 3
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        2,
+        1
+      ],
+      "child": [
+        3,
+        1
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        2,
+        1
+      ],
+      "child": [
+        2,
+        2
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        2,
+        0
+      ],
+      "step": 4
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        2,
+        0
+      ],
+      "child": [
+        3,
+        0
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        1,
+        2
+      ],
+      "step": 5
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        1,
+        2
+      ],
+      "child": [
+        0,
+        2
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        1,
+        2
+      ],
+      "child": [
+        1,
+        3
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        3,
+        1
+      ],
+      "step": 6
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        3,
+        1
+      ],
+      "child": [
+        4,
+        1
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        3,
+        1
+      ],
+      "child": [
+        3,
+        2
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        4,
+        1
+      ],
+      "step": 7
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        4,
+        1
+      ],
+      "child": [
+        5,
+        1
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        4,
+        1
+      ],
+      "child": [
+        4,
+        2
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        4,
+        1
+      ],
+      "child": [
+        4,
+        0
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        2,
+        2
+      ],
+      "step": 8
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        2,
+        2
+      ],
+      "child": [
+        2,
+        3
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        2,
+        3
+      ],
+      "step": 9
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        2,
+        3
+      ],
+      "child": [
+        3,
+        3
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        2,
+        3
+      ],
+      "child": [
+        2,
+        4
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        3,
+        0
+      ],
+      "step": 10
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        4,
+        0
+      ],
+      "step": 11
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        4,
+        0
+      ],
+      "child": [
+        5,
+        0
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        0,
+        1
+      ],
+      "step": 12
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        0,
+        2
+      ],
+      "step": 13
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        0,
+        2
+      ],
+      "child": [
+        0,
+        3
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        3,
+        2
+      ],
+      "step": 14
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        5,
+        1
+      ],
+      "step": 15
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        5,
+        1
+      ],
+      "child": [
+        6,
+        1
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        5,
+        1
+      ],
+      "child": [
+        5,
+        2
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        2,
+        4
+      ],
+      "step": 16
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        2,
+        4
+      ],
+      "child": [
+        3,
+        4
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        2,
+        4
+      ],
+      "child": [
+        1,
+        4
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        2,
+        4
+      ],
+      "child": [
+        2,
+        5
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        1,
+        4
+      ],
+      "step": 17
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        1,
+        4
+      ],
+      "child": [
+        0,
+        4
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        1,
+        4
+      ],
+      "child": [
+        1,
+        5
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        0,
+        4
+      ],
+      "step": 18
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        0,
+        4
+      ],
+      "child": [
+        0,
+        5
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        1,
+        3
+      ],
+      "step": 19
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        1,
+        5
+      ],
+      "step": 20
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        1,
+        5
+      ],
+      "child": [
+        1,
+        6
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        0,
+        3
+      ],
+      "step": 21
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        1,
+        6
+      ],
+      "step": 22
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        1,
+        6
+      ],
+      "child": [
+        2,
+        6
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        1,
+        6
+      ],
+      "child": [
+        0,
+        6
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        1,
+        6
+      ],
+      "child": [
+        1,
+        7
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        2,
+        5
+      ],
+      "step": 23
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        2,
+        5
+      ],
+      "child": [
+        3,
+        5
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        6,
+        1
+      ],
+      "step": 24
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        6,
+        1
+      ],
+      "child": [
+        7,
+        1
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        6,
+        1
+      ],
+      "child": [
+        6,
+        2
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        6,
+        1
+      ],
+      "child": [
+        6,
+        0
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        0,
+        6
+      ],
+      "step": 25
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        0,
+        6
+      ],
+      "child": [
+        0,
+        7
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        7,
+        1
+      ],
+      "step": 26
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        7,
+        1
+      ],
+      "child": [
+        8,
+        1
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        7,
+        1
+      ],
+      "child": [
+        7,
+        2
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        7,
+        1
+      ],
+      "child": [
+        7,
+        0
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        3,
+        4
+      ],
+      "step": 27
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        3,
+        4
+      ],
+      "child": [
+        4,
+        4
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        7,
+        2
+      ],
+      "step": 28
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        7,
+        2
+      ],
+      "child": [
+        8,
+        2
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        7,
+        2
+      ],
+      "child": [
+        7,
+        3
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        4,
+        2
+      ],
+      "step": 29
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        4,
+        2
+      ],
+      "child": [
+        4,
+        3
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        1,
+        7
+      ],
+      "step": 30
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        1,
+        7
+      ],
+      "child": [
+        2,
+        7
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        1,
+        7
+      ],
+      "child": [
+        1,
+        8
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        7,
+        3
+      ],
+      "step": 31
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        7,
+        3
+      ],
+      "child": [
+        8,
+        3
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        7,
+        3
+      ],
+      "child": [
+        6,
+        3
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        7,
+        3
+      ],
+      "child": [
+        7,
+        4
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        7,
+        0
+      ],
+      "step": 32
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        7,
+        0
+      ],
+      "child": [
+        8,
+        0
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        0,
+        7
+      ],
+      "step": 33
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        0,
+        7
+      ],
+      "child": [
+        0,
+        8
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        2,
+        6
+      ],
+      "step": 34
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        2,
+        6
+      ],
+      "child": [
+        3,
+        6
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        6,
+        0
+      ],
+      "step": 35
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        2,
+        7
+      ],
+      "step": 36
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        2,
+        7
+      ],
+      "child": [
+        3,
+        7
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        2,
+        7
+      ],
+      "child": [
+        2,
+        8
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        0,
+        5
+      ],
+      "step": 37
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        5,
+        2
+      ],
+      "step": 38
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        5,
+        2
+      ],
+      "child": [
+        5,
+        3
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        8,
+        0
+      ],
+      "step": 39
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        8,
+        0
+      ],
+      "child": [
+        9,
+        0
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        6,
+        2
+      ],
+      "step": 40
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        0,
+        8
+      ],
+      "step": 41
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        0,
+        8
+      ],
+      "child": [
+        0,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        3,
+        6
+      ],
+      "step": 42
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        3,
+        6
+      ],
+      "child": [
+        4,
+        6
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        8,
+        3
+      ],
+      "step": 43
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        8,
+        3
+      ],
+      "child": [
+        9,
+        3
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        8,
+        3
+      ],
+      "child": [
+        8,
+        4
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        5,
+        0
+      ],
+      "step": 44
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        4,
+        6
+      ],
+      "step": 45
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        4,
+        6
+      ],
+      "child": [
+        5,
+        6
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        4,
+        6
+      ],
+      "child": [
+        4,
+        7
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        4,
+        6
+      ],
+      "child": [
+        4,
+        5
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        4,
+        7
+      ],
+      "step": 46
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        4,
+        7
+      ],
+      "child": [
+        5,
+        7
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        4,
+        7
+      ],
+      "child": [
+        4,
+        8
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        4,
+        4
+      ],
+      "step": 47
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        4,
+        4
+      ],
+      "child": [
+        5,
+        4
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        0,
+        9
+      ],
+      "step": 48
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        0,
+        9
+      ],
+      "child": [
+        1,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        8,
+        1
+      ],
+      "step": 49
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        8,
+        1
+      ],
+      "child": [
+        9,
+        1
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        5,
+        4
+      ],
+      "step": 50
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        5,
+        4
+      ],
+      "child": [
+        6,
+        4
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        5,
+        4
+      ],
+      "child": [
+        5,
+        5
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        5,
+        3
+      ],
+      "step": 51
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        5,
+        5
+      ],
+      "step": 52
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        5,
+        5
+      ],
+      "child": [
+        6,
+        5
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        8,
+        4
+      ],
+      "step": 53
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        8,
+        4
+      ],
+      "child": [
+        9,
+        4
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        8,
+        4
+      ],
+      "child": [
+        8,
+        5
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        6,
+        5
+      ],
+      "step": 54
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        6,
+        5
+      ],
+      "child": [
+        7,
+        5
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        6,
+        5
+      ],
+      "child": [
+        6,
+        6
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        7,
+        4
+      ],
+      "step": 55
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        8,
+        2
+      ],
+      "step": 56
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        8,
+        2
+      ],
+      "child": [
+        9,
+        2
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        3,
+        5
+      ],
+      "step": 57
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        9,
+        3
+      ],
+      "step": 58
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        9,
+        3
+      ],
+      "child": [
+        10,
+        3
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        5,
+        7
+      ],
+      "step": 59
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        5,
+        7
+      ],
+      "child": [
+        6,
+        7
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        5,
+        7
+      ],
+      "child": [
+        5,
+        8
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        1,
+        8
+      ],
+      "step": 60
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        4,
+        5
+      ],
+      "step": 61
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        3,
+        7
+      ],
+      "step": 62
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        3,
+        7
+      ],
+      "child": [
+        3,
+        8
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        7,
+        5
+      ],
+      "step": 63
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        7,
+        5
+      ],
+      "child": [
+        7,
+        6
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        9,
+        1
+      ],
+      "step": 64
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        9,
+        1
+      ],
+      "child": [
+        10,
+        1
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        6,
+        7
+      ],
+      "step": 65
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        6,
+        7
+      ],
+      "child": [
+        7,
+        7
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        6,
+        7
+      ],
+      "child": [
+        6,
+        8
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        6,
+        6
+      ],
+      "step": 66
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        5,
+        6
+      ],
+      "step": 67
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        10,
+        3
+      ],
+      "step": 68
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        10,
+        3
+      ],
+      "child": [
+        11,
+        3
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        10,
+        3
+      ],
+      "child": [
+        10,
+        4
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        10,
+        3
+      ],
+      "child": [
+        10,
+        2
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        5,
+        8
+      ],
+      "step": 69
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        5,
+        8
+      ],
+      "child": [
+        5,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        1,
+        9
+      ],
+      "step": 70
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        1,
+        9
+      ],
+      "child": [
+        2,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        8,
+        5
+      ],
+      "step": 71
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        8,
+        5
+      ],
+      "child": [
+        9,
+        5
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        8,
+        5
+      ],
+      "child": [
+        8,
+        6
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        8,
+        6
+      ],
+      "step": 72
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        8,
+        6
+      ],
+      "child": [
+        9,
+        6
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        8,
+        6
+      ],
+      "child": [
+        8,
+        7
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        6,
+        3
+      ],
+      "step": 73
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        9,
+        6
+      ],
+      "step": 74
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        9,
+        6
+      ],
+      "child": [
+        10,
+        6
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        9,
+        6
+      ],
+      "child": [
+        9,
+        7
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        10,
+        6
+      ],
+      "step": 75
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        10,
+        6
+      ],
+      "child": [
+        11,
+        6
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        10,
+        6
+      ],
+      "child": [
+        10,
+        7
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        10,
+        6
+      ],
+      "child": [
+        10,
+        5
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        6,
+        4
+      ],
+      "step": 76
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        9,
+        5
+      ],
+      "step": 77
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        3,
+        8
+      ],
+      "step": 78
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        3,
+        8
+      ],
+      "child": [
+        3,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        9,
+        4
+      ],
+      "step": 79
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        2,
+        9
+      ],
+      "step": 80
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        10,
+        2
+      ],
+      "step": 81
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        10,
+        2
+      ],
+      "child": [
+        11,
+        2
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        7,
+        7
+      ],
+      "step": 82
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        7,
+        7
+      ],
+      "child": [
+        7,
+        8
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        3,
+        9
+      ],
+      "step": 83
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        3,
+        9
+      ],
+      "child": [
+        4,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        10,
+        1
+      ],
+      "step": 84
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        10,
+        1
+      ],
+      "child": [
+        11,
+        1
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        10,
+        1
+      ],
+      "child": [
+        10,
+        0
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        5,
+        9
+      ],
+      "step": 85
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        5,
+        9
+      ],
+      "child": [
+        6,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        4,
+        3
+      ],
+      "step": 86
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        11,
+        3
+      ],
+      "step": 87
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        11,
+        3
+      ],
+      "child": [
+        12,
+        3
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        11,
+        3
+      ],
+      "child": [
+        11,
+        4
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        2,
+        8
+      ],
+      "step": 88
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        10,
+        7
+      ],
+      "step": 89
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        10,
+        7
+      ],
+      "child": [
+        11,
+        7
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        10,
+        7
+      ],
+      "child": [
+        10,
+        8
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        7,
+        8
+      ],
+      "step": 90
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        7,
+        8
+      ],
+      "child": [
+        8,
+        8
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        7,
+        8
+      ],
+      "child": [
+        7,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        9,
+        7
+      ],
+      "step": 91
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        9,
+        7
+      ],
+      "child": [
+        9,
+        8
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        4,
+        8
+      ],
+      "step": 92
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        8,
+        7
+      ],
+      "step": 93
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        7,
+        9
+      ],
+      "step": 94
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        7,
+        9
+      ],
+      "child": [
+        8,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        11,
+        1
+      ],
+      "step": 95
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        11,
+        1
+      ],
+      "child": [
+        12,
+        1
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        11,
+        1
+      ],
+      "child": [
+        11,
+        0
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        11,
+        6
+      ],
+      "step": 96
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        11,
+        6
+      ],
+      "child": [
+        12,
+        6
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        11,
+        6
+      ],
+      "child": [
+        11,
+        5
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        12,
+        6
+      ],
+      "step": 97
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        12,
+        6
+      ],
+      "child": [
+        13,
+        6
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        12,
+        6
+      ],
+      "child": [
+        12,
+        7
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        12,
+        6
+      ],
+      "child": [
+        12,
+        5
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        8,
+        8
+      ],
+      "step": 98
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        11,
+        4
+      ],
+      "step": 99
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        11,
+        4
+      ],
+      "child": [
+        12,
+        4
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        12,
+        7
+      ],
+      "step": 100
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        12,
+        7
+      ],
+      "child": [
+        13,
+        7
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        12,
+        7
+      ],
+      "child": [
+        12,
+        8
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        9,
+        8
+      ],
+      "step": 101
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        9,
+        8
+      ],
+      "child": [
+        9,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        6,
+        8
+      ],
+      "step": 102
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        10,
+        0
+      ],
+      "step": 103
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        10,
+        4
+      ],
+      "step": 104
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        6,
+        9
+      ],
+      "step": 105
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        13,
+        7
+      ],
+      "step": 106
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        13,
+        7
+      ],
+      "child": [
+        14,
+        7
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        13,
+        7
+      ],
+      "child": [
+        13,
+        8
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        12,
+        8
+      ],
+      "step": 107
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        12,
+        8
+      ],
+      "child": [
+        11,
+        8
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        12,
+        8
+      ],
+      "child": [
+        12,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        11,
+        7
+      ],
+      "step": 108
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        13,
+        8
+      ],
+      "step": 109
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        13,
+        8
+      ],
+      "child": [
+        14,
+        8
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        13,
+        8
+      ],
+      "child": [
+        13,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        13,
+        6
+      ],
+      "step": 110
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        13,
+        6
+      ],
+      "child": [
+        14,
+        6
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        13,
+        6
+      ],
+      "child": [
+        13,
+        5
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        12,
+        9
+      ],
+      "step": 111
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        12,
+        9
+      ],
+      "child": [
+        11,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        11,
+        5
+      ],
+      "step": 112
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        11,
+        0
+      ],
+      "step": 113
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        11,
+        0
+      ],
+      "child": [
+        12,
+        0
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        12,
+        3
+      ],
+      "step": 114
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        12,
+        3
+      ],
+      "child": [
+        13,
+        3
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        12,
+        3
+      ],
+      "child": [
+        12,
+        2
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        10,
+        5
+      ],
+      "step": 115
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        14,
+        6
+      ],
+      "step": 116
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        14,
+        6
+      ],
+      "child": [
+        15,
+        6
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        14,
+        6
+      ],
+      "child": [
+        14,
+        5
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        13,
+        9
+      ],
+      "step": 117
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        13,
+        9
+      ],
+      "child": [
+        14,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        9,
+        2
+      ],
+      "step": 118
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        9,
+        0
+      ],
+      "step": 119
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        4,
+        9
+      ],
+      "step": 120
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        8,
+        9
+      ],
+      "step": 121
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        12,
+        5
+      ],
+      "step": 122
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        13,
+        3
+      ],
+      "step": 123
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        13,
+        3
+      ],
+      "child": [
+        14,
+        3
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        13,
+        3
+      ],
+      "child": [
+        13,
+        4
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        13,
+        3
+      ],
+      "child": [
+        13,
+        2
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        13,
+        2
+      ],
+      "step": 124
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        13,
+        2
+      ],
+      "child": [
+        14,
+        2
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        13,
+        2
+      ],
+      "child": [
+        13,
+        1
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        11,
+        2
+      ],
+      "step": 125
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        12,
+        2
+      ],
+      "step": 126
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        15,
+        6
+      ],
+      "step": 127
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        15,
+        6
+      ],
+      "child": [
+        16,
+        6
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        15,
+        6
+      ],
+      "child": [
+        15,
+        7
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        15,
+        6
+      ],
+      "child": [
+        15,
+        5
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        15,
+        7
+      ],
+      "step": 128
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        15,
+        7
+      ],
+      "child": [
+        16,
+        7
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        15,
+        7
+      ],
+      "child": [
+        15,
+        8
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        14,
+        3
+      ],
+      "step": 129
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        14,
+        3
+      ],
+      "child": [
+        15,
+        3
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        14,
+        3
+      ],
+      "child": [
+        14,
+        4
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        13,
+        1
+      ],
+      "step": 130
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        13,
+        1
+      ],
+      "child": [
+        14,
+        1
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        13,
+        1
+      ],
+      "child": [
+        13,
+        0
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        14,
+        8
+      ],
+      "step": 131
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        16,
+        7
+      ],
+      "step": 132
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        16,
+        7
+      ],
+      "child": [
+        17,
+        7
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        16,
+        7
+      ],
+      "child": [
+        16,
+        8
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        3,
+        3
+      ],
+      "step": 133
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        17,
+        7
+      ],
+      "step": 134
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        17,
+        7
+      ],
+      "child": [
+        18,
+        7
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        17,
+        7
+      ],
+      "child": [
+        17,
+        8
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        17,
+        7
+      ],
+      "child": [
+        17,
+        6
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        17,
+        8
+      ],
+      "step": 135
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        17,
+        8
+      ],
+      "child": [
+        18,
+        8
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        17,
+        8
+      ],
+      "child": [
+        17,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        12,
+        4
+      ],
+      "step": 136
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        18,
+        7
+      ],
+      "step": 137
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        18,
+        7
+      ],
+      "child": [
+        19,
+        7
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        18,
+        7
+      ],
+      "child": [
+        18,
+        6
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        14,
+        4
+      ],
+      "step": 138
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        14,
+        4
+      ],
+      "child": [
+        15,
+        4
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        18,
+        6
+      ],
+      "step": 139
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        18,
+        6
+      ],
+      "child": [
+        19,
+        6
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        18,
+        6
+      ],
+      "child": [
+        18,
+        5
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        12,
+        0
+      ],
+      "step": 140
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        19,
+        6
+      ],
+      "step": 141
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        19,
+        6
+      ],
+      "child": [
+        19,
+        5
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        18,
+        8
+      ],
+      "step": 142
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        18,
+        8
+      ],
+      "child": [
+        19,
+        8
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        18,
+        8
+      ],
+      "child": [
+        18,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        13,
+        4
+      ],
+      "step": 143
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        9,
+        9
+      ],
+      "step": 144
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        9,
+        9
+      ],
+      "child": [
+        10,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        14,
+        2
+      ],
+      "step": 145
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        14,
+        2
+      ],
+      "child": [
+        15,
+        2
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        14,
+        1
+      ],
+      "step": 146
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        14,
+        1
+      ],
+      "child": [
+        15,
+        1
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        14,
+        1
+      ],
+      "child": [
+        14,
+        0
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        13,
+        5
+      ],
+      "step": 147
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        17,
+        6
+      ],
+      "step": 148
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        17,
+        6
+      ],
+      "child": [
+        17,
+        5
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        7,
+        6
+      ],
+      "step": 149
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        14,
+        0
+      ],
+      "step": 150
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        14,
+        0
+      ],
+      "child": [
+        15,
+        0
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        17,
+        5
+      ],
+      "step": 151
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        17,
+        5
+      ],
+      "child": [
+        16,
+        5
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        17,
+        5
+      ],
+      "child": [
+        17,
+        4
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        15,
+        5
+      ],
+      "step": 152
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        19,
+        5
+      ],
+      "step": 153
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        19,
+        5
+      ],
+      "child": [
+        19,
+        4
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        19,
+        4
+      ],
+      "step": 154
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        19,
+        4
+      ],
+      "child": [
+        18,
+        4
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        19,
+        4
+      ],
+      "child": [
+        19,
+        3
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        14,
+        5
+      ],
+      "step": 155
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        18,
+        9
+      ],
+      "step": 156
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        18,
+        9
+      ],
+      "child": [
+        19,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        11,
+        8
+      ],
+      "step": 157
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        17,
+        4
+      ],
+      "step": 158
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        17,
+        4
+      ],
+      "child": [
+        16,
+        4
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        17,
+        4
+      ],
+      "child": [
+        17,
+        3
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        16,
+        8
+      ],
+      "step": 159
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        16,
+        8
+      ],
+      "child": [
+        16,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        19,
+        3
+      ],
+      "step": 160
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        19,
+        3
+      ],
+      "child": [
+        18,
+        3
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        19,
+        3
+      ],
+      "child": [
+        19,
+        2
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        15,
+        1
+      ],
+      "step": 161
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        15,
+        1
+      ],
+      "child": [
+        16,
+        1
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        19,
+        9
+      ],
+      "step": 162
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        15,
+        8
+      ],
+      "step": 163
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        15,
+        8
+      ],
+      "child": [
+        15,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        14,
+        9
+      ],
+      "step": 164
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        19,
+        8
+      ],
+      "step": 165
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        15,
+        3
+      ],
+      "step": 166
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        15,
+        3
+      ],
+      "child": [
+        16,
+        3
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        16,
+        9
+      ],
+      "step": 167
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        17,
+        3
+      ],
+      "step": 168
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        17,
+        3
+      ],
+      "child": [
+        17,
+        2
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        10,
+        8
+      ],
+      "step": 169
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        16,
+        3
+      ],
+      "step": 170
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        16,
+        3
+      ],
+      "child": [
+        16,
+        2
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        15,
+        2
+      ],
+      "step": 171
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        19,
+        2
+      ],
+      "step": 172
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        19,
+        2
+      ],
+      "child": [
+        18,
+        2
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        19,
+        2
+      ],
+      "child": [
+        19,
+        1
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        12,
+        1
+      ],
+      "step": 173
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        13,
+        0
+      ],
+      "step": 174
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        16,
+        4
+      ],
+      "step": 175
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        16,
+        5
+      ],
+      "step": 176
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        10,
+        9
+      ],
+      "step": 177
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        11,
+        9
+      ],
+      "step": 178
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        19,
+        7
+      ],
+      "step": 179
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        15,
+        9
+      ],
+      "step": 180
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        16,
+        6
+      ],
+      "step": 181
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        17,
+        9
+      ],
+      "step": 182
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        17,
+        2
+      ],
+      "step": 183
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        17,
+        2
+      ],
+      "child": [
+        17,
+        1
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        15,
+        4
+      ],
+      "step": 184
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        19,
+        1
+      ],
+      "step": 185
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        19,
+        1
+      ],
+      "child": [
+        18,
+        1
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        19,
+        1
+      ],
+      "child": [
+        19,
+        0
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        15,
+        0
+      ],
+      "step": 186
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        15,
+        0
+      ],
+      "child": [
+        16,
+        0
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        18,
+        4
+      ],
+      "step": 187
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        18,
+        1
+      ],
+      "step": 188
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        18,
+        1
+      ],
+      "child": [
+        18,
+        0
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        16,
+        0
+      ],
+      "step": 189
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        16,
+        0
+      ],
+      "child": [
+        17,
+        0
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        18,
+        3
+      ],
+      "step": 190
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        18,
+        2
+      ],
+      "step": 191
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        18,
+        0
+      ],
+      "step": 192
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        18,
+        5
+      ],
+      "step": 193
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        19,
+        0
+      ],
+      "step": 194
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        16,
+        1
+      ],
+      "step": 195
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        17,
+        1
+      ],
+      "step": 196
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        16,
+        2
+      ],
+      "step": 197
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        17,
+        0
+      ],
+      "step": 198
+    },
+    {
+      "phase": "generate",
+      "event": "activate",
+      "cell": [
+        14,
+        7
+      ],
+      "step": 199
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        1,
+        3
+      ],
+      "child": [
+        2,
+        3
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        2,
+        8
+      ],
+      "child": [
+        2,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        2,
+        9
+      ],
+      "child": [
+        3,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        5,
+        6
+      ],
+      "child": [
+        5,
+        5
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        6,
+        0
+      ],
+      "child": [
+        7,
+        0
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        7,
+        4
+      ],
+      "child": [
+        6,
+        4
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        8,
+        7
+      ],
+      "child": [
+        7,
+        7
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        9,
+        0
+      ],
+      "child": [
+        9,
+        1
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        11,
+        5
+      ],
+      "child": [
+        10,
+        5
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        12,
+        4
+      ],
+      "child": [
+        13,
+        4
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        12,
+        5
+      ],
+      "child": [
+        13,
+        5
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        15,
+        4
+      ],
+      "child": [
+        16,
+        4
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        15,
+        9
+      ],
+      "child": [
+        14,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        16,
+        5
+      ],
+      "child": [
+        16,
+        4
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        16,
+        9
+      ],
+      "child": [
+        15,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        17,
+        1
+      ],
+      "child": [
+        18,
+        1
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        17,
+        9
+      ],
+      "child": [
+        16,
+        9
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        18,
+        0
+      ],
+      "child": [
+        19,
+        0
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        18,
+        4
+      ],
+      "child": [
+        18,
+        5
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "link",
+      "parent": [
+        19,
+        7
+      ],
+      "child": [
+        19,
+        6
+      ],
+      "weight": 1.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        0,
+        3
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        0,
+        5
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        0,
+        6
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        0,
+        8
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        1,
+        1
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        1,
+        3
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        1,
+        9
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        2,
+        7
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        2,
+        8
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        4,
+        0
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        4,
+        5
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        5,
+        1
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        5,
+        3
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        5,
+        7
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        6,
+        5
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        6,
+        7
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        7,
+        9
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        8,
+        0
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        8,
+        3
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        8,
+        7
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        8,
+        8
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        9,
+        1
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        10,
+        3
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        12,
+        2
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        12,
+        6
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        13,
+        5
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        14,
+        3
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        14,
+        6
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        15,
+        7
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        17,
+        0
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        17,
+        6
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        17,
+        7
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        18,
+        0
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        19,
+        0
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "generate",
+      "event": "trap",
+      "cell": [
+        19,
+        3
+      ],
+      "cost": 5.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        0,
+        0
+      ],
+      "parent": null,
+      "distance": 0.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        1,
+        0
+      ],
+      "parent": [
+        0,
+        0
+      ],
+      "distance": 1.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        0,
+        1
+      ],
+      "parent": [
+        0,
+        0
+      ],
+      "distance": 1.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        2,
+        0
+      ],
+      "parent": [
+        1,
+        0
+      ],
+      "distance": 2.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        3,
+        0
+      ],
+      "parent": [
+        2,
+        0
+      ],
+      "distance": 3.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        1,
+        1
+      ],
+      "parent": [
+        1,
+        0
+      ],
+      "distance": 6.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        2,
+        1
+      ],
+      "parent": [
+        1,
+        1
+      ],
+      "distance": 7.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        1,
+        2
+      ],
+      "parent": [
+        1,
+        1
+      ],
+      "distance": 7.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        3,
+        1
+      ],
+      "parent": [
+        2,
+        1
+      ],
+      "distance": 8.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        2,
+        2
+      ],
+      "parent": [
+        2,
+        1
+      ],
+      "distance": 8.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        0,
+        2
+      ],
+      "parent": [
+        1,
+        2
+      ],
+      "distance": 8.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        4,
+        1
+      ],
+      "parent": [
+        3,
+        1
+      ],
+      "distance": 9.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        3,
+        2
+      ],
+      "parent": [
+        3,
+        1
+      ],
+      "distance": 9.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        2,
+        3
+      ],
+      "parent": [
+        2,
+        2
+      ],
+      "distance": 9.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        4,
+        2
+      ],
+      "parent": [
+        4,
+        1
+      ],
+      "distance": 10.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        3,
+        3
+      ],
+      "parent": [
+        2,
+        3
+      ],
+      "distance": 10.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        2,
+        4
+      ],
+      "parent": [
+        2,
+        3
+      ],
+      "distance": 10.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        4,
+        3
+      ],
+      "parent": [
+        4,
+        2
+      ],
+      "distance": 11.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        3,
+        4
+      ],
+      "parent": [
+        2,
+        4
+      ],
+      "distance": 11.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        1,
+        4
+      ],
+      "parent": [
+        2,
+        4
+      ],
+      "distance": 11.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        2,
+        5
+      ],
+      "parent": [
+        2,
+        4
+      ],
+      "distance": 11.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        1,
+        3
+      ],
+      "parent": [
+        1,
+        2
+      ],
+      "distance": 12.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        4,
+        4
+      ],
+      "parent": [
+        3,
+        4
+      ],
+      "distance": 12.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        0,
+        4
+      ],
+      "parent": [
+        1,
+        4
+      ],
+      "distance": 12.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        1,
+        5
+      ],
+      "parent": [
+        1,
+        4
+      ],
+      "distance": 12.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        3,
+        5
+      ],
+      "parent": [
+        2,
+        5
+      ],
+      "distance": 12.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        0,
+        3
+      ],
+      "parent": [
+        0,
+        2
+      ],
+      "distance": 13.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        5,
+        4
+      ],
+      "parent": [
+        4,
+        4
+      ],
+      "distance": 13.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        1,
+        6
+      ],
+      "parent": [
+        1,
+        5
+      ],
+      "distance": 13.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        5,
+        1
+      ],
+      "parent": [
+        4,
+        1
+      ],
+      "distance": 14.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        4,
+        0
+      ],
+      "parent": [
+        4,
+        1
+      ],
+      "distance": 14.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        6,
+        4
+      ],
+      "parent": [
+        5,
+        4
+      ],
+      "distance": 14.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        5,
+        5
+      ],
+      "parent": [
+        5,
+        4
+      ],
+      "distance": 14.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        2,
+        6
+      ],
+      "parent": [
+        1,
+        6
+      ],
+      "distance": 14.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        1,
+        7
+      ],
+      "parent": [
+        1,
+        6
+      ],
+      "distance": 14.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        6,
+        1
+      ],
+      "parent": [
+        5,
+        1
+      ],
+      "distance": 15.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        5,
+        2
+      ],
+      "parent": [
+        5,
+        1
+      ],
+      "distance": 15.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        5,
+        0
+      ],
+      "parent": [
+        4,
+        0
+      ],
+      "distance": 15.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        7,
+        4
+      ],
+      "parent": [
+        6,
+        4
+      ],
+      "distance": 15.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        5,
+        6
+      ],
+      "parent": [
+        5,
+        5
+      ],
+      "distance": 15.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        3,
+        6
+      ],
+      "parent": [
+        2,
+        6
+      ],
+      "distance": 15.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        1,
+        8
+      ],
+      "parent": [
+        1,
+        7
+      ],
+      "distance": 15.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        7,
+        1
+      ],
+      "parent": [
+        6,
+        1
+      ],
+      "distance": 16.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        6,
+        2
+      ],
+      "parent": [
+        6,
+        1
+      ],
+      "distance": 16.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        6,
+        0
+      ],
+      "parent": [
+        6,
+        1
+      ],
+      "distance": 16.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        7,
+        3
+      ],
+      "parent": [
+        7,
+        4
+      ],
+      "distance": 16.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        4,
+        6
+      ],
+      "parent": [
+        5,
+        6
+      ],
+      "distance": 16.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        0,
+        5
+      ],
+      "parent": [
+        0,
+        4
+      ],
+      "distance": 17.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        8,
+        1
+      ],
+      "parent": [
+        7,
+        1
+      ],
+      "distance": 17.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        7,
+        2
+      ],
+      "parent": [
+        7,
+        1
+      ],
+      "distance": 17.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        7,
+        0
+      ],
+      "parent": [
+        7,
+        1
+      ],
+      "distance": 17.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        6,
+        3
+      ],
+      "parent": [
+        7,
+        3
+      ],
+      "distance": 17.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        4,
+        7
+      ],
+      "parent": [
+        4,
+        6
+      ],
+      "distance": 17.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        0,
+        6
+      ],
+      "parent": [
+        1,
+        6
+      ],
+      "distance": 18.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        8,
+        2
+      ],
+      "parent": [
+        7,
+        2
+      ],
+      "distance": 18.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        4,
+        8
+      ],
+      "parent": [
+        4,
+        7
+      ],
+      "distance": 18.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        6,
+        5
+      ],
+      "parent": [
+        5,
+        5
+      ],
+      "distance": 19.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        2,
+        7
+      ],
+      "parent": [
+        1,
+        7
+      ],
+      "distance": 19.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        0,
+        7
+      ],
+      "parent": [
+        0,
+        6
+      ],
+      "distance": 19.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        9,
+        2
+      ],
+      "parent": [
+        8,
+        2
+      ],
+      "distance": 19.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        5,
+        3
+      ],
+      "parent": [
+        5,
+        2
+      ],
+      "distance": 20.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        7,
+        5
+      ],
+      "parent": [
+        6,
+        5
+      ],
+      "distance": 20.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        6,
+        6
+      ],
+      "parent": [
+        6,
+        5
+      ],
+      "distance": 20.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        3,
+        7
+      ],
+      "parent": [
+        2,
+        7
+      ],
+      "distance": 20.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        8,
+        3
+      ],
+      "parent": [
+        7,
+        3
+      ],
+      "distance": 21.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        4,
+        5
+      ],
+      "parent": [
+        4,
+        6
+      ],
+      "distance": 21.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        7,
+        6
+      ],
+      "parent": [
+        7,
+        5
+      ],
+      "distance": 21.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        3,
+        8
+      ],
+      "parent": [
+        3,
+        7
+      ],
+      "distance": 21.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        9,
+        1
+      ],
+      "parent": [
+        8,
+        1
+      ],
+      "distance": 22.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        8,
+        0
+      ],
+      "parent": [
+        7,
+        0
+      ],
+      "distance": 22.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        5,
+        7
+      ],
+      "parent": [
+        4,
+        7
+      ],
+      "distance": 22.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        9,
+        3
+      ],
+      "parent": [
+        8,
+        3
+      ],
+      "distance": 22.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        8,
+        4
+      ],
+      "parent": [
+        8,
+        3
+      ],
+      "distance": 22.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        3,
+        9
+      ],
+      "parent": [
+        3,
+        8
+      ],
+      "distance": 22.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        10,
+        1
+      ],
+      "parent": [
+        9,
+        1
+      ],
+      "distance": 23.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        9,
+        0
+      ],
+      "parent": [
+        9,
+        1
+      ],
+      "distance": 23.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        5,
+        8
+      ],
+      "parent": [
+        5,
+        7
+      ],
+      "distance": 23.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        9,
+        4
+      ],
+      "parent": [
+        8,
+        4
+      ],
+      "distance": 23.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        8,
+        5
+      ],
+      "parent": [
+        8,
+        4
+      ],
+      "distance": 23.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        4,
+        9
+      ],
+      "parent": [
+        3,
+        9
+      ],
+      "distance": 23.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        2,
+        9
+      ],
+      "parent": [
+        3,
+        9
+      ],
+      "distance": 23.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        2,
+        8
+      ],
+      "parent": [
+        2,
+        7
+      ],
+      "distance": 24.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        0,
+        8
+      ],
+      "parent": [
+        0,
+        7
+      ],
+      "distance": 24.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        11,
+        1
+      ],
+      "parent": [
+        10,
+        1
+      ],
+      "distance": 24.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        10,
+        0
+      ],
+      "parent": [
+        10,
+        1
+      ],
+      "distance": 24.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        5,
+        9
+      ],
+      "parent": [
+        5,
+        8
+      ],
+      "distance": 24.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        9,
+        5
+      ],
+      "parent": [
+        8,
+        5
+      ],
+      "distance": 24.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        8,
+        6
+      ],
+      "parent": [
+        8,
+        5
+      ],
+      "distance": 24.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        0,
+        9
+      ],
+      "parent": [
+        0,
+        8
+      ],
+      "distance": 25.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        12,
+        1
+      ],
+      "parent": [
+        11,
+        1
+      ],
+      "distance": 25.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        11,
+        0
+      ],
+      "parent": [
+        11,
+        1
+      ],
+      "distance": 25.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        6,
+        9
+      ],
+      "parent": [
+        5,
+        9
+      ],
+      "distance": 25.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        9,
+        6
+      ],
+      "parent": [
+        8,
+        6
+      ],
+      "distance": 25.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        12,
+        0
+      ],
+      "parent": [
+        11,
+        0
+      ],
+      "distance": 26.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        10,
+        6
+      ],
+      "parent": [
+        9,
+        6
+      ],
+      "distance": 26.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        9,
+        7
+      ],
+      "parent": [
+        9,
+        6
+      ],
+      "distance": 26.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        6,
+        7
+      ],
+      "parent": [
+        5,
+        7
+      ],
+      "distance": 27.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        10,
+        3
+      ],
+      "parent": [
+        9,
+        3
+      ],
+      "distance": 27.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        11,
+        6
+      ],
+      "parent": [
+        10,
+        6
+      ],
+      "distance": 27.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        10,
+        7
+      ],
+      "parent": [
+        10,
+        6
+      ],
+      "distance": 27.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        10,
+        5
+      ],
+      "parent": [
+        10,
+        6
+      ],
+      "distance": 27.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        9,
+        8
+      ],
+      "parent": [
+        9,
+        7
+      ],
+      "distance": 27.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        1,
+        9
+      ],
+      "parent": [
+        2,
+        9
+      ],
+      "distance": 28.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        7,
+        7
+      ],
+      "parent": [
+        6,
+        7
+      ],
+      "distance": 28.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        6,
+        8
+      ],
+      "parent": [
+        6,
+        7
+      ],
+      "distance": 28.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        11,
+        3
+      ],
+      "parent": [
+        10,
+        3
+      ],
+      "distance": 28.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        10,
+        4
+      ],
+      "parent": [
+        10,
+        3
+      ],
+      "distance": 28.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        10,
+        2
+      ],
+      "parent": [
+        10,
+        3
+      ],
+      "distance": 28.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        11,
+        5
+      ],
+      "parent": [
+        11,
+        6
+      ],
+      "distance": 28.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        11,
+        7
+      ],
+      "parent": [
+        10,
+        7
+      ],
+      "distance": 28.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        10,
+        8
+      ],
+      "parent": [
+        10,
+        7
+      ],
+      "distance": 28.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        9,
+        9
+      ],
+      "parent": [
+        9,
+        8
+      ],
+      "distance": 28.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        8,
+        7
+      ],
+      "parent": [
+        8,
+        6
+      ],
+      "distance": 29.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        7,
+        8
+      ],
+      "parent": [
+        7,
+        7
+      ],
+      "distance": 29.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        12,
+        3
+      ],
+      "parent": [
+        11,
+        3
+      ],
+      "distance": 29.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        11,
+        4
+      ],
+      "parent": [
+        11,
+        3
+      ],
+      "distance": 29.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        11,
+        2
+      ],
+      "parent": [
+        10,
+        2
+      ],
+      "distance": 29.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        10,
+        9
+      ],
+      "parent": [
+        9,
+        9
+      ],
+      "distance": 29.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        13,
+        3
+      ],
+      "parent": [
+        12,
+        3
+      ],
+      "distance": 30.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        12,
+        4
+      ],
+      "parent": [
+        11,
+        4
+      ],
+      "distance": 30.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        13,
+        4
+      ],
+      "parent": [
+        13,
+        3
+      ],
+      "distance": 31.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        13,
+        2
+      ],
+      "parent": [
+        13,
+        3
+      ],
+      "distance": 31.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        12,
+        6
+      ],
+      "parent": [
+        11,
+        6
+      ],
+      "distance": 32.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        14,
+        2
+      ],
+      "parent": [
+        13,
+        2
+      ],
+      "distance": 32.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        13,
+        1
+      ],
+      "parent": [
+        13,
+        2
+      ],
+      "distance": 32.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        13,
+        6
+      ],
+      "parent": [
+        12,
+        6
+      ],
+      "distance": 33.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        12,
+        7
+      ],
+      "parent": [
+        12,
+        6
+      ],
+      "distance": 33.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        12,
+        5
+      ],
+      "parent": [
+        12,
+        6
+      ],
+      "distance": 33.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        15,
+        2
+      ],
+      "parent": [
+        14,
+        2
+      ],
+      "distance": 33.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        14,
+        1
+      ],
+      "parent": [
+        13,
+        1
+      ],
+      "distance": 33.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        13,
+        0
+      ],
+      "parent": [
+        13,
+        1
+      ],
+      "distance": 33.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        8,
+        8
+      ],
+      "parent": [
+        7,
+        8
+      ],
+      "distance": 34.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        7,
+        9
+      ],
+      "parent": [
+        7,
+        8
+      ],
+      "distance": 34.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        12,
+        2
+      ],
+      "parent": [
+        12,
+        3
+      ],
+      "distance": 34.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        13,
+        7
+      ],
+      "parent": [
+        12,
+        7
+      ],
+      "distance": 34.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        12,
+        8
+      ],
+      "parent": [
+        12,
+        7
+      ],
+      "distance": 34.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        15,
+        1
+      ],
+      "parent": [
+        14,
+        1
+      ],
+      "distance": 34.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        14,
+        0
+      ],
+      "parent": [
+        14,
+        1
+      ],
+      "distance": 34.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        14,
+        3
+      ],
+      "parent": [
+        13,
+        3
+      ],
+      "distance": 35.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        8,
+        9
+      ],
+      "parent": [
+        7,
+        9
+      ],
+      "distance": 35.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        14,
+        7
+      ],
+      "parent": [
+        13,
+        7
+      ],
+      "distance": 35.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        13,
+        8
+      ],
+      "parent": [
+        13,
+        7
+      ],
+      "distance": 35.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        11,
+        8
+      ],
+      "parent": [
+        12,
+        8
+      ],
+      "distance": 35.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        12,
+        9
+      ],
+      "parent": [
+        12,
+        8
+      ],
+      "distance": 35.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        16,
+        1
+      ],
+      "parent": [
+        15,
+        1
+      ],
+      "distance": 35.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        15,
+        0
+      ],
+      "parent": [
+        14,
+        0
+      ],
+      "distance": 35.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        15,
+        3
+      ],
+      "parent": [
+        14,
+        3
+      ],
+      "distance": 36.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        14,
+        4
+      ],
+      "parent": [
+        14,
+        3
+      ],
+      "distance": 36.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        14,
+        8
+      ],
+      "parent": [
+        13,
+        8
+      ],
+      "distance": 36.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        13,
+        9
+      ],
+      "parent": [
+        13,
+        8
+      ],
+      "distance": 36.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        11,
+        9
+      ],
+      "parent": [
+        12,
+        9
+      ],
+      "distance": 36.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        16,
+        0
+      ],
+      "parent": [
+        15,
+        0
+      ],
+      "distance": 36.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        16,
+        3
+      ],
+      "parent": [
+        15,
+        3
+      ],
+      "distance": 37.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        15,
+        4
+      ],
+      "parent": [
+        14,
+        4
+      ],
+      "distance": 37.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        14,
+        9
+      ],
+      "parent": [
+        13,
+        9
+      ],
+      "distance": 37.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        14,
+        6
+      ],
+      "parent": [
+        13,
+        6
+      ],
+      "distance": 38.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        13,
+        5
+      ],
+      "parent": [
+        13,
+        6
+      ],
+      "distance": 38.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        16,
+        2
+      ],
+      "parent": [
+        16,
+        3
+      ],
+      "distance": 38.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        16,
+        4
+      ],
+      "parent": [
+        15,
+        4
+      ],
+      "distance": 38.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        15,
+        9
+      ],
+      "parent": [
+        14,
+        9
+      ],
+      "distance": 38.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        15,
+        6
+      ],
+      "parent": [
+        14,
+        6
+      ],
+      "distance": 39.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        14,
+        5
+      ],
+      "parent": [
+        14,
+        6
+      ],
+      "distance": 39.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        17,
+        4
+      ],
+      "parent": [
+        16,
+        4
+      ],
+      "distance": 39.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        16,
+        5
+      ],
+      "parent": [
+        16,
+        4
+      ],
+      "distance": 39.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        15,
+        8
+      ],
+      "parent": [
+        15,
+        9
+      ],
+      "distance": 39.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        16,
+        9
+      ],
+      "parent": [
+        15,
+        9
+      ],
+      "distance": 39.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        16,
+        6
+      ],
+      "parent": [
+        15,
+        6
+      ],
+      "distance": 40.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        15,
+        5
+      ],
+      "parent": [
+        15,
+        6
+      ],
+      "distance": 40.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        17,
+        5
+      ],
+      "parent": [
+        17,
+        4
+      ],
+      "distance": 40.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        17,
+        3
+      ],
+      "parent": [
+        17,
+        4
+      ],
+      "distance": 40.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        16,
+        8
+      ],
+      "parent": [
+        16,
+        9
+      ],
+      "distance": 40.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        17,
+        9
+      ],
+      "parent": [
+        16,
+        9
+      ],
+      "distance": 40.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        17,
+        0
+      ],
+      "parent": [
+        16,
+        0
+      ],
+      "distance": 41.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        17,
+        2
+      ],
+      "parent": [
+        17,
+        3
+      ],
+      "distance": 41.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        16,
+        7
+      ],
+      "parent": [
+        16,
+        8
+      ],
+      "distance": 41.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        17,
+        8
+      ],
+      "parent": [
+        17,
+        9
+      ],
+      "distance": 41.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        17,
+        1
+      ],
+      "parent": [
+        17,
+        2
+      ],
+      "distance": 42.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        18,
+        8
+      ],
+      "parent": [
+        17,
+        8
+      ],
+      "distance": 42.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        18,
+        1
+      ],
+      "parent": [
+        17,
+        1
+      ],
+      "distance": 43.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        19,
+        8
+      ],
+      "parent": [
+        18,
+        8
+      ],
+      "distance": 43.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        18,
+        9
+      ],
+      "parent": [
+        18,
+        8
+      ],
+      "distance": 43.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        15,
+        7
+      ],
+      "parent": [
+        15,
+        6
+      ],
+      "distance": 44.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        19,
+        1
+      ],
+      "parent": [
+        18,
+        1
+      ],
+      "distance": 44.0
+    },
+    {
+      "phase": "solve",
+      "event": "explore",
+      "cell": [
+        19,
+        9
+      ],
+      "parent": [
+        18,
+        9
+      ],
+      "distance": 44.0
+    },
+    {
+      "phase": "solve",
+      "event": "path",
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          13,
+          9
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          15,
+          9
+        ],
+        [
+          16,
+          9
+        ],
+        [
+          17,
+          9
+        ],
+        [
+          17,
+          8
+        ],
+        [
+          18,
+          8
+        ],
+        [
+          18,
+          9
+        ],
+        [
+          19,
+          9
+        ]
+      ]
+    }
+  ]
+}

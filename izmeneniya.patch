@@ -1,0 +1,565 @@
+diff --git a/scripts/__init__.py b/scripts/__init__.py
+new file mode 100644
+index 0000000..e69de29
+diff --git a/scripts/compare.py b/scripts/compare.py
+new file mode 100644
+index 0000000..4feb8f6
+--- /dev/null
++++ b/scripts/compare.py
+@@ -0,0 +1,131 @@
++"""Сравнение BFS, DFS и Дейкстры для отчёта.
++
++Запуск из корня репозитория:  python scripts/compare.py
++Печатает таблицы в формате Markdown.
++"""
++
++from __future__ import annotations
++
++import random
++import statistics
++import sys
++import tracemalloc
++from pathlib import Path
++
++sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
++sys.setrecursionlimit(10000)
++
++from src.maze_py import (  # noqa: E402
++    BinaryTreeGenerator,
++    BreadthFirstSolver,
++    DepthFirstSolver,
++    DijkstraSolver,
++    MazeGrid,
++    RandomGrowthGenerator,
++    SidewinderGenerator,
++    SpanningTreeGenerator,
++)
++
++GENERATORS = {
++    "spanning-tree": SpanningTreeGenerator,
++    "binary-tree": BinaryTreeGenerator,
++    "random-growth": RandomGrowthGenerator,
++    "sidewinder": SidewinderGenerator,
++}
++SOLVERS = {
++    "BFS": BreadthFirstSolver,
++    "DFS": DepthFirstSolver,
++    "Дейкстра": DijkstraSolver,
++}
++
++
++def build(gen, seed, w=20, h=10, braid=0.25, traps=0.0, trap_cost=5.0):
++    """Строит карту так же, как main.py (те же сиды для braid и ловушек)."""
++    grid = MazeGrid(w, h)
++    tree = GENERATORS[gen](seed=seed).generate(grid, (0, 0))
++    if braid > 0:
++        grid.braid(random.Random(seed + 2), braid)
++    target = (w - 1, h - 1)
++    if traps > 0:
++        grid.place_traps(
++            random.Random(seed + 3), traps, trap_cost,
++            exclude={grid.cell(0, 0), grid.cell(*target)},
++        )
++    return tree, target
++
++
++def table_one_seed(traps):
++    print(f"\n### Все генераторы, 20x10, braid 0.25, traps {traps}, seed 42\n")
++    print("| Генератор | Алгоритм | Шаги | Стоимость | Посещено клеток | Время, мс |")
++    print("|---|---|---:|---:|---:|---:|")
++    for gen in GENERATORS:
++        tree, target = build(gen, 42, traps=traps)
++        for name, cls in SOLVERS.items():
++            # время берём как медиану 50 запусков, один замер слишком шумный
++            times, sol = [], None
++            for _ in range(50):
++                sol = cls().solve(tree, target)
++                times.append(sol.stats.runtime_ms)
++            print(
++                f"| {gen} | {name} | {sol.steps} | {sol.cost:.2f} | "
++                f"{sol.stats.nodes_expanded} | {statistics.median(times):.3f} |"
++            )
++
++
++def table_many_seeds(traps, n=200):
++    print(f"\n### Средние по {n} картам (seed 0..{n-1}), 20x10, braid 0.25, traps {traps}\n")
++    print("| Генератор | Алгоритм | Шаги (ср.) | Стоимость (ср.) | Посещено (ср.) |")
++    print("|---|---|---:|---:|---:|")
++    diff = {}
++    for gen in GENERATORS:
++        acc = {name: [[], [], []] for name in SOLVERS}
++        differ = 0
++        for seed in range(n):
++            tree, target = build(gen, seed, traps=traps)
++            paths = {}
++            for name, cls in SOLVERS.items():
++                sol = cls().solve(tree, target)
++                acc[name][0].append(sol.steps)
++                acc[name][1].append(sol.cost)
++                acc[name][2].append(sol.stats.nodes_expanded)
++                paths[name] = [c.coords for c in sol.path]
++            differ += paths["BFS"] != paths["Дейкстра"]
++        diff[gen] = differ
++        for name, (st, co, vi) in acc.items():
++            print(
++                f"| {gen} | {name} | {statistics.mean(st):.1f} | "
++                f"{statistics.mean(co):.1f} | {statistics.mean(vi):.1f} |"
++            )
++    print("\nДоля карт, где маршрут BFS не совпал с маршрутом Дейкстры:\n")
++    for gen, d in diff.items():
++        print(f"- {gen}: {d} из {n} ({100 * d / n:.0f}%)")
++
++
++def table_scaling():
++    print("\n### Рост времени и памяти с размером (spanning-tree, braid 0.25, traps 0.15, цель в противоположном углу)\n")
++    print("| Размер | Клеток | Алгоритм | Посещено | Время, мс | Пик памяти, КБ |")
++    print("|---|---:|---|---:|---:|---:|")
++    for size in (20, 50, 100, 200):
++        tree, target = build("spanning-tree", 1, w=size, h=size, traps=0.15)
++        for name, cls in SOLVERS.items():
++            solver = cls()
++            times = []
++            for _ in range(5):
++                sol = solver.solve(tree, target)
++                times.append(sol.stats.runtime_ms)
++            tracemalloc.start()
++            solver.solve(tree, target)
++            _, peak = tracemalloc.get_traced_memory()
++            tracemalloc.stop()
++            print(
++                f"| {size}x{size} | {size * size} | {name} | {sol.stats.nodes_expanded} | "
++                f"{statistics.median(times):.2f} | {peak / 1024:.0f} |"
++            )
++
++
++if __name__ == "__main__":
++    table_one_seed(0.0)
++    table_one_seed(0.15)
++    table_many_seeds(0.0)
++    table_many_seeds(0.15)
++    table_scaling()
+diff --git a/scripts/draw_routes.py b/scripts/draw_routes.py
+new file mode 100644
+index 0000000..9059a9c
+--- /dev/null
++++ b/scripts/draw_routes.py
+@@ -0,0 +1,83 @@
++"""Рисует маршруты BFS, DFS и Дейкстры на одной карте (PNG для отчёта).
++
++python scripts/draw_routes.py --traps 0.15 --out routes.png
++"""
++
++from __future__ import annotations
++
++import argparse
++import sys
++from pathlib import Path
++
++import matplotlib
++
++matplotlib.use("Agg")
++import matplotlib.pyplot as plt  # noqa: E402
++
++sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
++from scripts.compare import SOLVERS, build  # noqa: E402
++
++
++def draw(ax, tree, target, solution, title):
++    grid = tree.grid
++    w, h = grid.width, grid.height
++    for cell in grid:
++        if cell.cost > 1:
++            ax.add_patch(plt.Rectangle((cell.x, cell.y), 1, 1, color="#bbbbbb", lw=0))
++    seen = {c for c in solution.explored}
++    for cell in grid:
++        if cell in seen and cell.cost <= 1:
++            ax.add_patch(plt.Rectangle((cell.x, cell.y), 1, 1, color="#eef3fb", lw=0))
++    # стены: рисуем там, где нет прохода к соседу
++    for cell in grid:
++        x, y = cell.x, cell.y
++        east = grid.cell(x + 1, y) if x + 1 < w else None
++        south = grid.cell(x, y + 1) if y + 1 < h else None
++        if east is None or east not in cell.links:
++            ax.plot([x + 1, x + 1], [y, y + 1], color="black", lw=1.4)
++        if south is None or south not in cell.links:
++            ax.plot([x, x + 1], [y + 1, y + 1], color="black", lw=1.4)
++    ax.plot([0, w], [0, 0], color="black", lw=1.4)
++    ax.plot([0, 0], [0, h], color="black", lw=1.4)
++    xs = [c.x + 0.5 for c in solution.path]
++    ys = [c.y + 0.5 for c in solution.path]
++    ax.plot(xs, ys, color="#d62728", lw=2.4)
++    ax.scatter([xs[0]], [ys[0]], color="#2ca02c", s=50, zorder=5)
++    ax.scatter([xs[-1]], [ys[-1]], color="#1f3a93", s=50, zorder=5)
++    ax.set_xlim(-0.2, w + 0.2)
++    ax.set_ylim(h + 0.2, -0.2)  # y вниз, как в ASCII-выводе
++    ax.set_aspect("equal")
++    ax.axis("off")
++    ax.set_title(title, fontsize=11)
++
++
++def main():
++    p = argparse.ArgumentParser()
++    p.add_argument("--generator", default="spanning-tree")
++    p.add_argument("--seed", type=int, default=42)
++    p.add_argument("--width", type=int, default=20)
++    p.add_argument("--height", type=int, default=10)
++    p.add_argument("--braid", type=float, default=0.25)
++    p.add_argument("--traps", type=float, default=0.15)
++    p.add_argument("--out", default="routes.png")
++    a = p.parse_args()
++
++    fig, axes = plt.subplots(3, 1, figsize=(8, 13))
++    for ax, (name, cls) in zip(axes, SOLVERS.items()):
++        tree, target = build(a.generator, a.seed, a.width, a.height, a.braid, a.traps)
++        sol = cls().solve(tree, target)
++        draw(ax, tree, target, sol,
++             f"{name}: {sol.steps} шагов, стоимость {sol.cost:g}, "
++             f"посещено {sol.stats.nodes_expanded}")
++    fig.suptitle(
++        f"{a.generator}, {a.width}x{a.height}, braid {a.braid}, traps {a.traps}, seed {a.seed}\n"
++        "серые клетки - ловушки, голубые - посещённые, красная линия - путь",
++        fontsize=10,
++    )
++    fig.tight_layout()
++    fig.savefig(a.out, dpi=130)
++    print(a.out)
++
++
++if __name__ == "__main__":
++    main()
+diff --git a/src/maze_py/solvers/depth_first.py b/src/maze_py/solvers/depth_first.py
+index a70a92f..4b39ac6 100644
+--- a/src/maze_py/solvers/depth_first.py
++++ b/src/maze_py/solvers/depth_first.py
+@@ -1,11 +1,13 @@
+-"""Заготовка поиска в глубину (DFS).
++"""Поиск в глубину (DFS).
+ 
+-Реализуйте обход по стеку; готовый BFS лежит в ``breadth_first.py``.
++Итеративная версия на стеке (обычный list: append/pop). Рекурсию не
++использую: на лабиринте 100x100 глубина может перевалить за лимит
++рекурсии Python (1000 по умолчанию).
+ """
+ 
+ from __future__ import annotations
+ 
+-from typing import List, Tuple
++from typing import Dict, List, Tuple
+ 
+ from ..animation import AnimationRecorder
+ from ..grid import Cell, MazeTree
+@@ -13,14 +15,13 @@ from .base import MazeSolver
+ 
+ 
+ class DepthFirstSolver(MazeSolver):
+-    """Найдите любой путь от ``tree.root`` до цели.
+-
+-    DFS не гарантирует кратчайший путь: он идёт вглубь, пока может, и
+-    возвращается назад из тупиков. Это нормально - в лабиринте с ловушками
+-    DFS как раз показывает "любой путь", а BFS и Дейкстра - "дешёвый".
+-    * записывайте шаги через ``recorder.record('solve', 'explore', cell=...,
+-      parent=...)``; при желании добавьте ``distance=depth`` (число шагов
+-      от старта), чтобы визуализатор раскрасил клетки по глубине.
++    """Находит какой-нибудь путь от ``tree.root`` до цели.
++
++    Клетка считается посещённой в момент, когда её сняли со стека, а не
++    когда положили. Так порядок обхода совпадает с "настоящим" DFS:
++    идём в последнего добавленного соседа, пока не упрёмся в тупик.
++    Веса и ловушки при поиске не учитываются, стоимость найденного пути
++    считает базовый класс.
+     """
+ 
+     name = "dfs"
+@@ -32,7 +33,47 @@ class DepthFirstSolver(MazeSolver):
+         *,
+         recorder: AnimationRecorder | None = None,
+     ) -> Tuple[List[Cell], List[Cell]]:
+-        raise NotImplementedError(
+-            "DepthFirstSolver._traverse ещё не реализован: "
+-            "напишите алгоритм в src/maze_py/solvers/depth_first.py"
+-        )
++        target_cell = tree.grid.cell(*target)
++
++        # В стеке лежат пары (клетка, родитель): родителя фиксируем только
++        # при снятии, иначе одна клетка могла бы получить чужого родителя.
++        stack: List[Tuple[Cell, Cell | None]] = [(tree.root, None)]
++        parents: Dict[Cell, Cell | None] = {}
++        depth: Dict[Cell, int] = {}
++        explored: List[Cell] = []
++
++        while stack:
++            cell, parent = stack.pop()
++            if cell in parents:
++                continue  # уже были здесь другим путём (в лабиринте с петлями)
++
++            parents[cell] = parent
++            depth[cell] = 0 if parent is None else depth[parent] + 1
++            explored.append(cell)
++
++            if recorder:
++                recorder.record(
++                    "solve",
++                    "explore",
++                    cell=list(cell.coords),
++                    parent=list(parent.coords) if parent else None,
++                    distance=depth[cell],
++                )
++
++            if cell is target_cell:
++                break
++
++            for neighbor in cell.links:
++                if neighbor not in parents:
++                    stack.append((neighbor, cell))
++
++        path = self._build_path(parents, target_cell)
++
++        if path and recorder:
++            recorder.record(
++                "solve",
++                "path",
++                cells=[list(step.coords) for step in path],
++            )
++
++        return path, explored
+diff --git a/src/maze_py/solvers/dijkstra.py b/src/maze_py/solvers/dijkstra.py
+index 7dc57e0..8b51829 100644
+--- a/src/maze_py/solvers/dijkstra.py
++++ b/src/maze_py/solvers/dijkstra.py
+@@ -1,13 +1,15 @@
+-"""Заготовка алгоритма Дейкстры.
++"""Алгоритм Дейкстры: путь минимальной суммарной стоимости.
+ 
+-Здесь нужно реализовать поиск пути минимальной суммарной стоимости во
+-взвешенном лабиринте. Сейчас метод ``_traverse`` намеренно поднимает
+-``NotImplementedError`` - CLI покажет это сообщение.
++Стоимость хода берётся из ``grid.move_cost``: вес прохода, умноженный на
++стоимость клетки, в которую входим (ловушка дороже обычной клетки).
++Все веса положительные, так что Дейкстра здесь корректна.
+ """
+ 
+ from __future__ import annotations
+ 
+-from typing import List, Tuple
++import heapq
++from itertools import count
++from typing import Dict, List, Tuple
+ 
+ from ..animation import AnimationRecorder
+ from ..grid import Cell, MazeTree
+@@ -15,22 +17,11 @@ from .base import MazeSolver
+ 
+ 
+ class DijkstraSolver(MazeSolver):
+-    """Найдите путь минимальной стоимости во взвешенном графе.
+-
+-    Что уже готово в движке:
+-
+-    * ``tree.root`` - стартовая клетка, ``tree.grid.cell(*target)`` - цель;
+-    * ``tree.grid.move_cost(cell, neighbor)`` - стоимость перехода: вес
+-      прохода x стоимость клетки (ловушка дороже);
+-    * ``cell.links`` - словарь "сосед -> вес прохода";
+-    * ``self._build_path(parents, target)`` восстанавливает путь по словарю
+-      "клетка -> родитель" (как в ``breadth_first.py``);
+-    * ``self._path_cost(path)`` считает сумму весов - вызывается в ``solve``
+-      автоматически для статистики.
+-    * записывайте шаги через ``recorder.record('solve', 'explore', cell=...,
+-      parent=..., distance=cost)``; ``distance`` - стоимость достижения
+-      клетки (у BFS это число шагов, у Дейкстры - накопленная стоимость),
+-      по ней визуализатор красит клетки.
++    """Ищет путь минимальной стоимости во взвешенном лабиринте.
++
++    Приоритетная очередь - ``heapq``. Вместо операции decrease-key
++    в кучу просто кладётся новая запись с меньшей стоимостью, а устаревшие
++    записи пропускаются при извлечении ("ленивое удаление").
+     """
+ 
+     name = "dijkstra"
+@@ -42,7 +33,58 @@ class DijkstraSolver(MazeSolver):
+         *,
+         recorder: AnimationRecorder | None = None,
+     ) -> Tuple[List[Cell], List[Cell]]:
+-        raise NotImplementedError(
+-            "DijkstraSolver._traverse ещё не реализован: "
+-            "напишите алгоритм в src/maze_py/solvers/dijkstra.py"
+-        )
++        grid = tree.grid
++        target_cell = grid.cell(*target)
++
++        # Счётчик разрывает ничьи по стоимости: клетки между собой не
++        # сравниваются, и при равной стоимости раньше выходит та, что
++        # раньше попала в очередь.
++        tie = count()
++        heap: List[Tuple[float, int, Cell]] = [(0.0, next(tie), tree.root)]
++        dist: Dict[Cell, float] = {tree.root: 0.0}
++        parents: Dict[Cell, Cell | None] = {tree.root: None}
++        done: set[Cell] = set()
++        explored: List[Cell] = []
++
++        while heap:
++            cost, _, cell = heapq.heappop(heap)
++            if cell in done:
++                continue  # устаревшая запись: клетку уже закрыли дешевле
++            done.add(cell)
++            explored.append(cell)
++
++            if recorder:
++                parent = parents[cell]
++                recorder.record(
++                    "solve",
++                    "explore",
++                    cell=list(cell.coords),
++                    parent=list(parent.coords) if parent else None,
++                    distance=cost,
++                )
++
++            # Когда цель снята с кучи, её стоимость окончательная.
++            if cell is target_cell:
++                break
++
++            for neighbor in cell.links:
++                if neighbor in done:
++                    continue
++                new_cost = cost + grid.move_cost(cell, neighbor)
++                # Нашли более дешёвый путь к клетке - обновляем
++                # (в том числе если клетка уже лежит в куче).
++                if new_cost < dist.get(neighbor, float("inf")):
++                    dist[neighbor] = new_cost
++                    parents[neighbor] = cell
++                    heapq.heappush(heap, (new_cost, next(tie), neighbor))
++
++        path = self._build_path(parents, target_cell)
++
++        if path and recorder:
++            recorder.record(
++                "solve",
++                "path",
++                cells=[list(step.coords) for step in path],
++            )
++
++        return path, explored
+diff --git a/tests/test_solvers.py b/tests/test_solvers.py
+new file mode 100644
+index 0000000..9d36f1f
+--- /dev/null
++++ b/tests/test_solvers.py
+@@ -0,0 +1,119 @@
++"""Проверки DFS и Дейкстры на случайных лабиринтах.
++
++Дейкстру сверяю с Беллманом-Фордом (медленный, но простой и независимый
++способ посчитать минимальную стоимость), BFS - с числом шагов.
++"""
++
++from __future__ import annotations
++
++import random
++
++import pytest
++
++from src.maze_py import (
++    BinaryTreeGenerator,
++    BreadthFirstSolver,
++    DepthFirstSolver,
++    DijkstraSolver,
++    MazeGrid,
++    RandomGrowthGenerator,
++    SidewinderGenerator,
++    SpanningTreeGenerator,
++)
++
++GENERATORS = [
++    SpanningTreeGenerator,
++    BinaryTreeGenerator,
++    RandomGrowthGenerator,
++    SidewinderGenerator,
++]
++
++
++def build(gen_cls, seed, w=9, h=7, braid=0.5, traps=0.2):
++    grid = MazeGrid(w, h)
++    tree = gen_cls(seed=seed).generate(grid, (0, 0))
++    if braid:
++        grid.braid(random.Random(seed + 2), braid)
++    target = (w - 1, h - 1)
++    if traps:
++        grid.place_traps(
++            random.Random(seed + 3), traps, 5.0,
++            exclude={grid.cell(0, 0), grid.cell(*target)},
++        )
++    return grid, tree, target
++
++
++def bellman_ford(grid, source):
++    dist = {cell: float("inf") for cell in grid}
++    dist[source] = 0.0
++    for _ in range(grid.width * grid.height):
++        changed = False
++        for a in grid:
++            if dist[a] == float("inf"):
++                continue
++            for b in a.links:
++                c = dist[a] + grid.move_cost(a, b)
++                if c < dist[b] - 1e-12:
++                    dist[b] = c
++                    changed = True
++        if not changed:
++            break
++    return dist
++
++
++def is_valid_path(path, start, target):
++    if not path or path[0] is not start or path[-1] is not target:
++        return False
++    if len(set(path)) != len(path):  # без повторов клеток
++        return False
++    return all(b in a.links for a, b in zip(path, path[1:]))
++
++
++CASES = [(g, s) for g in GENERATORS for s in range(15)]
++
++
++@pytest.mark.parametrize("gen_cls,seed", CASES)
++def test_dijkstra_matches_bellman_ford(gen_cls, seed):
++    grid, tree, target = build(gen_cls, seed)
++    sol = DijkstraSolver().solve(tree, target)
++    expected = bellman_ford(grid, tree.root)[grid.cell(*target)]
++    assert is_valid_path(sol.path, tree.root, grid.cell(*target))
++    assert sol.cost == pytest.approx(expected)
++
++
++@pytest.mark.parametrize("gen_cls,seed", CASES)
++def test_dfs_finds_valid_path(gen_cls, seed):
++    grid, tree, target = build(gen_cls, seed)
++    sol = DepthFirstSolver().solve(tree, target)
++    assert sol.found
++    assert is_valid_path(sol.path, tree.root, grid.cell(*target))
++
++
++@pytest.mark.parametrize("gen_cls,seed", CASES)
++def test_relations_between_solvers(gen_cls, seed):
++    _, tree, target = build(gen_cls, seed)
++    bfs = BreadthFirstSolver().solve(tree, target)
++    dfs = DepthFirstSolver().solve(tree, target)
++    dij = DijkstraSolver().solve(tree, target)
++    # BFS - минимум шагов, Дейкстра - минимум стоимости.
++    assert bfs.steps <= dfs.steps and bfs.steps <= dij.steps
++    assert dij.cost <= bfs.cost + 1e-9 and dij.cost <= dfs.cost + 1e-9
++
++
++@pytest.mark.parametrize("gen_cls", GENERATORS)
++def test_tree_without_loops_gives_same_route(gen_cls):
++    # Без петель путь единственный - все три алгоритма обязаны его найти.
++    _, tree, target = build(gen_cls, 7, braid=0, traps=0.3)
++    paths = [
++        [c.coords for c in s().solve(tree, target).path]
++        for s in (BreadthFirstSolver, DepthFirstSolver, DijkstraSolver)
++    ]
++    assert paths[0] == paths[1] == paths[2]
++
++
++def test_start_equals_target():
++    grid = MazeGrid(3, 3)
++    tree = SpanningTreeGenerator(seed=1).generate(grid, (0, 0))
++    for solver in (DepthFirstSolver(), DijkstraSolver()):
++        sol = solver.solve(tree, (0, 0))
++        assert sol.found and sol.steps == 0 and sol.cost == 0
